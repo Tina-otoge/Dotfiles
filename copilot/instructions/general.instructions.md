@@ -2,10 +2,8 @@
 applyTo: "**"
 ---
 
-To source or create a Python virtual environment, use the `psrc` command. It is
-a bash function available to you that enables the venv in the current shell. It
-takes care of creating it and installing dependencies if the directory does not
-already exist.
+When installing Python dependencies for a project, do so under .venv.
+When calling Python or pip, refer to the one in the venv if it exists.
 
 Before importing GitHub Actions action, always lookup their README to know the
 latest stable version.

@@ -1,9 +1,9 @@
-Do not use quotes around strings if they don't containt variables.
+Do not use quotes around strings if they don't contain variables.
 
 For example, instead of writing:
 
 ```yaml
-- name: "Install nginx
+- name: "Install nginx"
 ```
 
 Do this:
@@ -37,9 +37,11 @@ Omit ansible.builtin prefix when using modules. For example, instead of writing:
   ansible.builtin.yum:
     name: nginx
 ```
+
 Write:
 
-```yaml- name: Install nginx
+```yaml
+- name: Install nginx
   yum:
     name: nginx
 ```
